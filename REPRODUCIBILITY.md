@@ -45,4 +45,6 @@ yet been verified against a native OR-Tools installation.
 
 See [OPT](opt/README.md) for the original comparison data and the new
 experiment runner. Original generated instances and the historical seed were
-not retained. New runs save instances and metadata, allowing subsequent replay.
+not retained. The completed new runs (140 instances, 280 results) are archived in
+[`opt/data/ablation/`](opt/data/ablation/README.md), with saved instances and
+metadata for subsequent replay.

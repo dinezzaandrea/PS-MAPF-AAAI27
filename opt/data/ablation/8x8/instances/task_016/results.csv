@@ -1,0 +1,3 @@
+grid_size,sweep,task,replicate,seed,obstacle_density,agent_density,tasked_ratio,nominal_station_density,pivot_density,attempts,vertices,agents,tasked_agents,stations,pivots,lb,lb_time,timeout,workers,python,host,slurm_job,ortools,model,status,makespan,runtime,returncode
+8,agents,16,2,428016,0.1,0.4,0.5,0.1,0.05,1,58,23,11,23,2,6,0.00010516680777072906,60.0,8,3.11.5,lagrange-c07.hpcdisma.polito.it,2522431,9.15.6755,base,SOLVED,7,18.665905,0
+8,agents,16,2,428016,0.1,0.4,0.5,0.1,0.05,1,58,23,11,23,2,6,0.00010516680777072906,60.0,8,3.11.5,lagrange-c07.hpcdisma.polito.it,2522431,9.15.6755,fully-anon,SOLVED,7,1.522122,0

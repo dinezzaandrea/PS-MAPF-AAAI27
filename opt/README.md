@@ -26,6 +26,11 @@ be replayed. The original OR-Tools version is unconfirmed.
 
 ## New experiments
 
+The completed 11 December 2026 encoding comparison, including all 140 saved
+instances, 280 result rows, configurations and solver logs, is available in
+[`data/ablation/`](data/ablation/README.md). Python 3.11.5 and OR-Tools
+9.15.6755 were used; see the archived metadata for the exact protocol.
+
 Install the Python dependencies from the repository root:
 
 ```sh
