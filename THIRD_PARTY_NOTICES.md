@@ -1,32 +1,38 @@
+
 # Third-party materials and dependencies
 
-The proposed MIT license would apply to the project's original software
-and associated documentation only, subject to confirmation of the rights holders.
-It does not relicense third-party benchmark data, dependency packages, paper text,
-or experimental datasets.
+The MIT License applies to the original PS-MAPF software and associated
+software documentation. Original experimental data are licensed under
+CC BY 4.0 to the extent that the authors hold the relevant rights.
+Third-party materials retain their respective licenses.
 
 ## Moving AI benchmarks
 
-This repository includes maps from the Moving AI Lab MAPF benchmark collection
-(e.g., `empty-*`, `random-*`, `random512-*`, and `warehouse-*` maps; confirm the
-provenance of each map before release). The source site makes its benchmark data
-available under the Open Data Commons Attribution License (ODC-By 1.0):
+This repository includes maps from the Moving AI Lab MAPF benchmark
+collection, distributed under the Open Data Commons Attribution License
+(ODC-BY 1.0).
 
 - Source: https://www.movingai.com/benchmarks/mapf.html
 - License: https://opendatacommons.org/licenses/by/1-0/
-- Citation: R. Stern et al., *Multi-Agent Pathfinding: Definitions, Variants,
-  and Benchmarks*, SoCS 2019; N. R. Sturtevant, *Benchmarks for Grid-Based
-  Pathfinding*, IEEE Transactions on Computational Intelligence and AI in Games,
-  2012 (see the source site for the appropriate attribution).
 
-Generated PS-MAPF scenarios, custom maps and historical result CSV files are
-included for reproducibility. Their redistribution rights and any separate data
-license must be confirmed by the authors/institutions before public release;
-where derived from Moving AI data, preserve the original attribution.
+References:
 
-## External dependencies (not bundled)
+- R. Stern et al., *Multi-Agent Pathfinding: Definitions, Variants,
+  and Benchmarks*, SoCS, 2019.
+- N. R. Sturtevant, *Benchmarks for Grid-Based Pathfinding*,
+  IEEE Transactions on Computational Intelligence and AI in Games, 2012.
+
+PS-MAPF instances and scenarios derived from Moving AI benchmarks retain
+the applicable attribution requirements of the original benchmark data.
+Original additions and experimental results are licensed under CC BY 4.0.
+
+## External dependencies
+
+The following dependencies are not bundled with this repository and
+remain subject to their respective licenses:
 
 - Google OR-Tools (Apache-2.0): https://github.com/google/or-tools
-- JSON for Modern C++ / nlohmann/json (MIT): https://github.com/nlohmann/json
-- NumPy, SciPy, matplotlib, pandas, seaborn: installed from their upstream
-  Python packages, subject to their own licenses.
+- JSON for Modern C++ / nlohmann/json (MIT):
+  https://github.com/nlohmann/json
+- Python packages listed in the requirements files, distributed under
+  their respective upstream licenses.
