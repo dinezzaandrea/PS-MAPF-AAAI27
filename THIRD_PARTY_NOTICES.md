@@ -1,6 +1,6 @@
 # Third-party materials and dependencies
 
-The proposed MIT license in `LICENSE` applies to the project's original software
+The proposed MIT license would apply to the project's original software
 and associated documentation only, subject to confirmation of the rights holders.
 It does not relicense third-party benchmark data, dependency packages, paper text,
 or experimental datasets.

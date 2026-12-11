@@ -15,3 +15,7 @@ reproduced_*.csv
 # New experiment output directories
 reproduced_sat_*/
 *.egg-info/
+
+# SLURM experiment outputs
+opt/logs/
+opt/runs/

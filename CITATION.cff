@@ -2,11 +2,15 @@ cff-version: 1.2.0
 message: "If you use PS-MAPF, please cite the accompanying paper."
 title: "PS-MAPF"
 type: software
+repository-code: "https://github.com/dinezzaandrea/PS-MAPF-AAAI27"
 authors:
   - given-names: Andrea
     family-names: Di Nezza
   - given-names: Mihir
     family-names: Patel
+  - given-names: David L.
+    family-names: Fairbairn
+    affiliation: University of Durham
   - given-names: Fabio
     family-names: Fagnani
   - given-names: Sara
@@ -19,6 +23,9 @@ preferred-citation:
       family-names: Di Nezza
     - given-names: Mihir
       family-names: Patel
+    - given-names: David L.
+      family-names: Fairbairn
+      affiliation: University of Durham
     - given-names: Fabio
       family-names: Fagnani
     - given-names: Sara
