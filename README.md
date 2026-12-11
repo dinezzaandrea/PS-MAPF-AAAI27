@@ -90,9 +90,23 @@ comparison data, see [`opt/README.md`](opt/README.md).
 For dataset coverage and differences between the released and historical
 experimental code, see [Reproducibility notes](REPRODUCIBILITY.md).
 
-## Citation and licensing
 
-Please cite the accompanying paper using [`CITATION.cff`](CITATION.cff).
-See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for benchmark attribution.
-The software license is pending confirmation by the rights holders; the
-repository is not yet a public licensed release.
+## Citation
+
+If you use this software or the accompanying experimental datasets in your
+research, please cite our AAAI-27 paper using [`CITATION.cff`](CITATION.cff).
+
+## License
+
+- **Software:** The original source code and associated software documentation
+  are released under the [MIT License](LICENSE).
+- **Experimental data:** Original PS-MAPF instances, scenarios, and experimental
+  results are released under the
+  [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/),
+  to the extent that the authors hold the relevant rights.
+- **Third-party benchmarks:** Moving AI benchmark data retain their original
+  [Open Data Commons Attribution License (ODC-BY 1.0)](https://opendatacommons.org/licenses/by/1-0/).
+
+See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for attribution and
+additional information.
+
