@@ -1,7 +1,7 @@
 # Encoding comparison (11 December 2026)
 
-These are the new Lagrange runs, separate from the historical CSVs in
-`../results/`. All per-instance files and merged CSVs are preserved verbatim;
+These are the reference Lagrange runs for the encoding comparison.
+All per-instance files and merged CSVs are preserved verbatim;
 `summary.csv` is derived from the merged CSVs. The `instances/task_NNN/`
 directories contain the instance, seed and configuration, two result rows,
 solver logs, and answer JSON files when produced. Answer JSONs record status

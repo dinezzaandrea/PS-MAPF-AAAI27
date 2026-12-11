@@ -19,3 +19,6 @@ reproduced_sat_*/
 # SLURM experiment outputs
 opt/logs/
 opt/runs/
+
+# Output of the exploratory OPT driver
+opt/data/results/

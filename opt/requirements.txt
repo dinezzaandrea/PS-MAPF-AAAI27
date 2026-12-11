@@ -1,5 +1,5 @@
-# Original experiment environment/version is not known.
-# These are installation dependencies, not a reconstruction of historical pins.
+# General Python OPT dependencies. For the recorded ablation environment,
+# use requirements-ablation.txt with Python 3.11.5.
 ortools
 numpy
 pandas

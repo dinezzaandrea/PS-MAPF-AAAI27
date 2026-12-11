@@ -43,8 +43,9 @@ yet been verified against a native OR-Tools installation.
 
 ## SAT encoding comparison
 
-See [OPT](opt/README.md) for the original comparison data and the new
-experiment runner. Original generated instances and the historical seed were
-not retained. The completed new runs (140 instances, 280 results) are archived in
-[`opt/data/ablation/`](opt/data/ablation/README.md), with saved instances and
-metadata for subsequent replay.
+The reference encoding comparison consists of 140 saved instances (280 model
+results) generated on 11 December 2026. See [OPT](opt/README.md) and
+[`opt/data/ablation/`](opt/data/ablation/README.md) for the protocol, inputs,
+results and replay instructions. These runs supersede the exploratory SAT
+comparison; the original generated instances and seed were not retained.
+The six main benchmark datasets remain unchanged.
