@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+build/
+cmake-build-*/
+temp_instance.json
+benchmark_results.csv
+reproduced_*.csv
+
+# New experiment output directories
+reproduced_sat_*/
+*.egg-info/

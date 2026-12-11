@@ -1,0 +1,7 @@
+# Original experiment environment/version is not known.
+# These are installation dependencies, not a reconstruction of historical pins.
+ortools
+numpy
+pandas
+matplotlib
+seaborn

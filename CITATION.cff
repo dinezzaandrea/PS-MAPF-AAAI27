@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use PS-MAPF, please cite the accompanying paper."
+title: "PS-MAPF"
+type: software
+authors:
+  - given-names: Andrea
+    family-names: Di Nezza
+  - given-names: Mihir
+    family-names: Patel
+  - given-names: Fabio
+    family-names: Fagnani
+  - given-names: Sara
+    family-names: Bernardini
+preferred-citation:
+  type: conference-paper
+  title: "Pivot-and-Station Multi-Agent Path Finding: Solvability, Complexity, and Algorithms"
+  authors:
+    - given-names: Andrea
+      family-names: Di Nezza
+    - given-names: Mihir
+      family-names: Patel
+    - given-names: Fabio
+      family-names: Fagnani
+    - given-names: Sara
+      family-names: Bernardini
+  conference:
+    name: "41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027
+  url: "https://arxiv.org/abs/2608.24585"
